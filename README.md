@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Beaudelaire Lahoume, Lead Developer @ Flexysoft, Cotonou, Benin" width="100%">
+  <img src="assets/banner.svg" alt="Beaudelaire Lahoume, Tech Lead @ Flexysoft, Cotonou, Benin" width="100%">
 </p>
 
 <p align="center">
@@ -10,8 +10,8 @@
 
 <br>
 
-I lead a small dev team at **Flexysoft**, building web platforms end to end: Django APIs, Next.js and Angular fronts, AWS underneath.
-After hours I build the developer tools I wish I had, in whatever language fits the job, and I give them away.
+Tech Lead at **Flexysoft**, building web platforms end to end: Django APIs, Next.js and Angular fronts, AWS underneath.
+After hours I build the developer tools I wish I had, in whatever language fits the job, and I open-source them.
 
 <br>
 
@@ -49,6 +49,8 @@ The **free, open-source Mac cleaner**. Smart Scan, Space Explorer, uninstaller, 
 
 **Conventional Commits, generated** from your diff with GPT, Claude or a local model. Splits messy changes into atomic commits, writes PR descriptions, bumps SemVer, builds the changelog. CLI, VS Code extension and GitHub Action.
 
+<a href="https://github.com/root-lr/commitly"><img src="assets/commitly.svg" alt="commitly proposing three conventional commit messages in a terminal" width="100%"></a>
+
 `pipx install commitly`
 
 </td>
@@ -58,9 +60,20 @@ The **free, open-source Mac cleaner**. Smart Scan, Space Explorer, uninstaller, 
 
 **Observability for Docker apps in one command.** Deploys Grafana, Prometheus, Loki, Tempo and Alertmanager, detects Django, FastAPI, Celery, PostgreSQL and Redis, and wires the tracing for you.
 
+<a href="https://github.com/root-lr/observaboard"><img src="https://github.com/root-lr/observaboard/raw/main/docs/images/architecture.svg" alt="observaboard architecture" width="100%"></a>
+
+`observa up --all-in-one --with-example`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### [pocket-ledger](https://github.com/root-lr/pocket-ledger) &nbsp;![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?logo=kotlin&logoColor=7F52FF)
 
 **Personal finance backend done right.** CQRS and event sourcing, Kafka and Debezium, per-user encryption with crypto-shredding, every ISO 4217 currency, architecture enforced by ArchUnit.
+
+<p align="center"><a href="https://github.com/root-lr/pocket-ledger"><img src="assets/pocket-ledger.svg" alt="pocket-ledger architecture: commands go to an append-only event store that feeds Kafka and the read models" width="80%"></a></p>
 
 </td>
 </tr>

@@ -23,7 +23,7 @@
 <rect x="0" y="0" width="744" height="320" fill="url(#fade)"/>
 <text class="t m sub" x="56" y="78">~/cotonou $ whoami</text>
 <text class="t name" x="56" y="140">Beaudelaire Lahoume</text>
-<text class="t sub" x="56" y="178">Lead Developer @ Flexysoft · Cotonou, Benin</text>
+<text class="t sub" x="56" y="178">Tech Lead @ Flexysoft · Cotonou, Benin</text>
 <g class="t m"><text class="role r1" x="56" y="236">&gt; ships Django APIs and Next.js apps</text>
 <text class="role r2" x="56" y="236">&gt; writes Rust, Go and Swift after hours</text>
 <text class="role r3" x="56" y="236">&gt; builds open-source dev tools</text>
