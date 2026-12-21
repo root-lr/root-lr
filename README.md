@@ -105,8 +105,29 @@ The **free, open-source Mac cleaner**. Smart Scan, Space Explorer, uninstaller, 
 
 <br>
 
+## 🎓 Certifications
+
 <p align="center">
-  🎓 Anthropic Academy: <i>Claude Code in Action</i> · <i>Claude Platform 101</i><br>
+  <b>☁️ Cloud & Kubernetes</b><br>
+  <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=0d1117" alt="AWS: Certified Cloud Practitioner">
+  <img src="https://img.shields.io/badge/CNCF-KCNA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=0d1117" alt="CNCF: KCNA">
+  <img src="https://img.shields.io/badge/Linux_Foundation-Kubernetes_%26_Cloud_Native_Essentials-326CE5?style=for-the-badge&logo=linuxfoundation&logoColor=white&labelColor=0d1117" alt="Linux Foundation: Kubernetes & Cloud Native Essentials">
+</p>
+
+<p align="center">
+  <b>🤖 AI</b><br>
+  <img src="https://img.shields.io/badge/DeepLearning.AI_%C3%97_AWS-Generative_AI_with_LLMs-39d353?style=for-the-badge&logo=coursera&logoColor=white&labelColor=0d1117" alt="DeepLearning.AI × AWS: Generative AI with LLMs">
+  <img src="https://img.shields.io/badge/Anthropic-Claude_Code_in_Action-D97757?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0d1117" alt="Anthropic: Claude Code in Action">
+  <img src="https://img.shields.io/badge/Anthropic-Claude_Platform_101-D97757?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0d1117" alt="Anthropic: Claude Platform 101">
+</p>
+
+<p align="center">
+  <b>🛡️ Engineering</b><br>
+  <img src="https://img.shields.io/badge/Linux_Foundation-LFD121_Developing_Secure_Software-39d353?style=for-the-badge&logo=linuxfoundation&logoColor=white&labelColor=0d1117" alt="Linux Foundation: LFD121 Developing Secure Software">
+  <img src="https://img.shields.io/badge/Google-Project_Management-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=0d1117" alt="Google: Project Management">
+</p>
+
+<p align="center">
   🗣️ French · English<br><br>
   <sub>Most of my work lives in private repos. The open-source side is where I experiment.</sub>
 </p>
