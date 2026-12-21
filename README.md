@@ -25,11 +25,9 @@ After hours I build the developer tools I wish I had, in whatever language fits 
 
 Clipboard and files across all your devices, **peer-to-peer and end-to-end encrypted** over QUIC. No account, no cloud. Comes with **interdesk**: one mouse and keyboard for every computer on your desk.
 
-<a href="https://github.com/root-lr/crossdrop"><img src="https://github.com/root-lr/crossdrop/raw/main/docs/desktop.png" alt="crossdrop desktop app"></a>
+<a href="https://github.com/root-lr/crossdrop"><img src="https://github.com/root-lr/crossdrop/raw/main/docs/desktop.png" alt="crossdrop desktop app" width="100%"></a>
 
-```sh
-brew install root-lr/crossdrop/crossdrop
-```
+`brew install root-lr/crossdrop/crossdrop`
 
 </td>
 <td width="50%" valign="top">
@@ -38,11 +36,9 @@ brew install root-lr/crossdrop/crossdrop
 
 The **free, open-source Mac cleaner**. Smart Scan, Space Explorer, uninstaller, dev caches, Docker, AI models. As polished as the paid ones, with no subscription and no telemetry.
 
-<a href="https://github.com/root-lr/Balai"><img src="https://github.com/root-lr/Balai/raw/main/docs/images/demo.gif" alt="Balai demo"></a>
+<a href="https://github.com/root-lr/Balai"><img src="https://github.com/root-lr/Balai/raw/main/docs/images/demo.gif" alt="Balai demo" width="100%"></a>
 
-```sh
-brew install --cask root-lr/balai/balai
-```
+`brew install --cask root-lr/balai/balai`
 
 </td>
 </tr>
@@ -53,11 +49,7 @@ brew install --cask root-lr/balai/balai
 
 **Conventional Commits, generated** from your diff with GPT, Claude or a local model. Splits messy changes into atomic commits, writes PR descriptions, bumps SemVer, builds the changelog. CLI, VS Code extension and GitHub Action.
 
-<a href="https://github.com/root-lr/commitly"><img src="https://github.com/root-lr/commitly/raw/main/docs/demo.gif" alt="commitly demo"></a>
-
-```sh
-pipx install commitly
-```
+`pipx install commitly`
 
 </td>
 <td width="50%" valign="top">
@@ -88,8 +80,7 @@ pipx install commitly
 ## 📈 This year on GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=root-lr&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" alt="GitHub stats">
-  <img height="165" src="https://streak-stats.demolab.com?user=root-lr&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=c9d1d9&currStreakNum=f6f5ef&sideNums=f6f5ef&dates=8b949e" alt="Contribution streak">
+  <img src="https://streak-stats.demolab.com?user=root-lr&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=c9d1d9&currStreakNum=f6f5ef&sideNums=f6f5ef&dates=8b949e" alt="Contribution streak">
 </p>
 
 <p align="center">
